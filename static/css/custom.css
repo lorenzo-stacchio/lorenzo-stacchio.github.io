@@ -130,6 +130,123 @@ a:hover > .pub-icon,
   color: var(--ls-accent);
 }
 
+/* --- News feed ----------------------------------------------------------- */
+
+.news-feed {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.35rem;
+  padding-block: 0.95rem;
+  border-bottom: 1px solid var(--ls-rule);
+  transition: background-color 0.18s ease;
+}
+
+.news-item:last-child {
+  border-bottom: 0;
+}
+
+/* Only rows that actually lead somewhere get hover feedback. */
+.news-item:has(.news-item__title a):hover {
+  background-color: var(--ls-accent-soft);
+}
+
+/* The date column only earns its own track once there is room for it. */
+@media (min-width: 576px) {
+  .news-item {
+    grid-template-columns: 8.5rem 1fr;
+    column-gap: 1.5rem;
+    gap: 0;
+  }
+}
+
+.news-item__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  /* Optical alignment with the first line of the title, which is larger. */
+  padding-top: 0.1rem;
+}
+
+@media (min-width: 576px) {
+  .news-item__meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+}
+
+.news-item__date {
+  color: var(--ls-muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.news-item__tag {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background-color: var(--ls-accent-soft);
+  color: var(--ls-accent);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.6;
+}
+
+.news-item__title {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin: 0 0 0.2rem;
+}
+
+.news-item__title a {
+  color: inherit;
+}
+
+.news-item__arrow {
+  margin-left: 0.25em;
+  font-size: 0.8em;
+  color: var(--ls-muted);
+}
+
+.news-item__text {
+  color: var(--ls-muted);
+  font-size: 0.95rem;
+  max-width: var(--ls-measure);
+}
+
+.news-item__text p:last-child {
+  margin-bottom: 0;
+}
+
+/* An item still ahead of us: the date carries the accent, so "what's next"
+   is legible without a second badge competing with the tag. */
+.news-item--upcoming .news-item__date {
+  color: var(--ls-accent);
+  font-weight: 600;
+}
+
+.news-item--upcoming .news-item__date::before {
+  content: '';
+  display: inline-block;
+  width: 0.4rem;
+  height: 0.4rem;
+  margin-right: 0.45rem;
+  border-radius: 50%;
+  background-color: currentColor;
+  vertical-align: 0.12em;
+}
+
 /* --- Avatar -------------------------------------------------------------- */
 
 .avatar-circle {
@@ -264,6 +381,7 @@ textarea:focus-visible,
 /* --- Print --------------------------------------------------------------- */
 
 @media print {
+  .news-item,
   .pub-list-item {
     break-inside: avoid;
     border-bottom: 1px solid #ddd;

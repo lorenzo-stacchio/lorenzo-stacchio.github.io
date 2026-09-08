@@ -111,3 +111,12 @@ Supervisor of 2 B.Sc. theses and co-supervisor of 13 B.Sc./M.Sc. theses across B
 <p align="left">
   <img height=200 align="left" src="https://github-readme-stats.vercel.app/api?username=lorenzo-stacchio&rank_icon=github" />
 </p>-->
+
+## Run locally 
+
+winget install GoLang.Go
+winget install Hugo.Hugo.Extended --version 0.119.0
+
+cd <project folder>
+hugo server -D
+

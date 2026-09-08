@@ -1,0 +1,63 @@
+{{/* Wowchemy Blocks: News (site-author block).
+
+     A dated feed of announcements. Items are data, declared in the block's
+     `content.items` in `content/_index.md`, exactly as `experience` and
+     `accomplishments` declare theirs:
+
+       - date: '2026-10-05'      # required, ISO, quoted
+         tag: Workshop           # optional short label
+         title: '...'            # required, markdown
+         description: '...'      # optional, markdown
+         url: '...'              # optional, internal path, #anchor or http(s)
+
+     Block options: `content.title`, `content.subtitle`, `content.text`,
+     `content.date_format` (default `Jan 2006`), `content.count` (cap the
+     number of items shown), `design.columns`. */}}
+
+{{/* Initialise */}}
+{{ $page := .wcPage }}
+{{ $block := .wcBlock }}
+{{ $columns := $block.design.columns | default "1" }}
+{{ $date_format := $block.content.date_format | default "Jan 2006" }}
+
+{{/* Newest first, then optionally capped. */}}
+{{ $items := $block.content.items | default slice }}
+{{ $items = sort $items ".date" "desc" }}
+{{ with $block.content.count }}{{ $items = first . $items }}{{ end }}
+
+<div class="col-12 {{ if eq $columns "2" }}col-lg-8{{ end }}">
+  {{ with $block.content.text }}{{ . | emojify | $page.RenderString }}{{ end }}
+
+  {{ if $items }}
+    <ol class="news-feed">
+      {{ range $items }}
+        {{ $date := time .date }}
+        {{ $upcoming := gt $date.Unix now.Unix }}
+        {{ $href := .url | default "" }}
+        {{ $external := hasPrefix $href "http" }}
+        {{ if and $href (not $external) (not (hasPrefix $href "#")) }}
+          {{ $href = relURL $href }}
+        {{ end }}
+        <li class="news-item{{ if $upcoming }} news-item--upcoming{{ end }}">
+          <div class="news-item__meta">
+            <time class="news-item__date" datetime="{{ $date.Format "2006-01-02" }}">
+              {{- $date.Format $date_format -}}
+            </time>
+            {{ with .tag }}<span class="news-item__tag">{{ . | markdownify | emojify }}</span>{{ end }}
+          </div>
+          <div class="news-item__body">
+            <h3 class="news-item__title">
+              {{- with $href }}<a href="{{ . }}"{{ if $external }} target="_blank" rel="noopener"{{ end }}>{{ end -}}
+              {{- .title | markdownify | emojify -}}
+              {{- if and $href $external }}<span class="news-item__arrow" aria-hidden="true">&#8599;</span>{{ end -}}
+              {{- with $href }}</a>{{ end -}}
+            </h3>
+            {{ with .description }}
+              <div class="news-item__text">{{ . | markdownify | emojify }}</div>
+            {{ end }}
+          </div>
+        </li>
+      {{ end }}
+    </ol>
+  {{ end }}
+</div>
