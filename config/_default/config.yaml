@@ -70,5 +70,6 @@ security:
   _merge: deep
 sitemap:
   _merge: deep
+  filename: sitemap.xml
 minify:
   _merge: deep

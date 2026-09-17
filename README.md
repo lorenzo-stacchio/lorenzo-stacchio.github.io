@@ -114,9 +114,11 @@ Supervisor of 2 B.Sc. theses and co-supervisor of 13 B.Sc./M.Sc. theses across B
 
 ## Run locally 
 
+
+
 winget install GoLang.Go
 winget install Hugo.Hugo.Extended --version 0.119.0
 
 cd <project folder>
+$env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')
 hugo server -D
-
