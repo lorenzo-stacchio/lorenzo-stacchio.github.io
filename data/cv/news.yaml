@@ -37,18 +37,6 @@
   description: Italian ASN in Information Processing Systems (IINF-05/A), valid until July 2038.
   url: '#awards'
 
-- date: '2026-07-27'
-  tag: Publication
-  title: "“Teaching economic and political geography through GeoAI: lessons from the STEM4Humanities project and design-based pedagogies”"
-  description: "[Journal of Geography in Higher Education](https://www.tandfonline.com/journals/cjgh20) (Taylor & Francis), 1–16."
-  url: '/publication/teaching-economic-and-political-geography-through-geoai-lessons-from-the-stem4humanities-project-and-design-based-pedagogies/'
-
-- date: '2026-05-01'
-  tag: Publication
-  title: "“RELD: Regularization by Latent Denoising”"
-  description: "[IEEE Signal Processing Letters](https://signalprocessingsociety.org/publications-resources/ieee-signal-processing-letters), 33, 2305–2309 — a latent-denoising regulariser for inverse problems in image restoration."
-  url: '/publication/reld-regularization-by-latent-denoising/'
-
 - date: '2026-04-01'
   tag: Publication
   title: "“Orchestrating Generative AI Paradigms with Human-in-the-Loop for 3D Generation”"
