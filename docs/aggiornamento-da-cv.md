@@ -45,8 +45,9 @@ Servono `pandoc`, `pdftotext`, Hugo extended 0.119.0, Go e
 - I lavori in revisione o accettati con riserva, e gli incarichi non ancora
   iniziati. Vanno segnalati a Lorenzo, che decide.
 - Ciò che Lorenzo ha tolto dal sito (per esempio il seminario VARLAB 2025).
-- Nelle news, l'articolo GeoAI (*Journal of Geography in Higher Education*):
-  Lorenzo l'ha tolto da lì, ma resta tra le pubblicazioni.
+- Nelle news, gli articoli GeoAI (*Journal of Geography in Higher Education*) e
+  *Beyond screen time*: Lorenzo li ha tolti da lì, ma restano tra le
+  pubblicazioni.
 
 `static/uploads/cv.pdf` è un CV inglese separato, composto in LaTeX: questa
 procedura non lo rigenera.
