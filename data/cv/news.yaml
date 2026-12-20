@@ -73,12 +73,6 @@
   description: "[Virtual Reality](https://link.springer.com/journal/10055) (Springer), in press — voice as an added channel for digital-twin instruction."
   url: '/publication/voice-augmented-extended-reality-digital-twin-instruction-the-case-of-the-rubiks-cube/'
 
-- date: '2025-09-15'
-  tag: Workshop
-  title: HUARL, the 1st workshop on Humans in the eXtended AI Loop, held at ICIAP 2025
-  description: Principal organiser of the workshop on human-in-the-loop design and evaluation of immersive AI-driven systems.
-  url: '/conferences/huarl_iciap/'
-
 - date: '2025-03-01'
   tag: Award
   title: Best Paper Award at IEEE VR 2025

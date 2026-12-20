@@ -48,6 +48,7 @@ Servono `pandoc`, `pdftotext`, Hugo extended 0.119.0, Go e
 - Nelle news, gli articoli GeoAI (*Journal of Geography in Higher Education*),
   *Beyond screen time* e RSplitZero: Lorenzo li ha tolti da lì, ma restano tra
   le pubblicazioni.
+- Nelle news, il workshop HUARL 2025: resta in `content/conferences/`.
 
 `static/uploads/cv.pdf` è un CV inglese separato, composto in LaTeX: questa
 procedura non lo rigenera.
