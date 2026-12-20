@@ -43,6 +43,12 @@
   description: Italian ASN in Information Processing Systems (IINF-05/A), valid until July 2038.
   url: '#awards'
 
+- date: '2026-05-01'
+  tag: Publication
+  title: "“RELD: Regularization by Latent Denoising”"
+  description: "[IEEE Signal Processing Letters](https://signalprocessingsociety.org/publications-resources/ieee-signal-processing-letters), 33, 2305–2309 — a latent-denoising regulariser for inverse problems in image restoration."
+  url: '/publication/reld-regularization-by-latent-denoising/'
+
 - date: '2026-04-01'
   tag: Publication
   title: "“Orchestrating Generative AI Paradigms with Human-in-the-Loop for 3D Generation”"
