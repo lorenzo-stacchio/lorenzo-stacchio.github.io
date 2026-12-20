@@ -1,0 +1,44 @@
+# Positions, shown in this order. Rendered by layouts/partials/blocks/experience.html.
+# Source: the CV. See docs/aggiornamento-da-cv.md.
+
+- title: Research Fellow in Computer Science
+  company: University of Macerata, Department of Political Sciences, Communication and International Relations (SPOCRI)
+  company_url: 'https://www.unimc.it/en?set_language=en'
+  location: Macerata, Italy
+  date_start: '2024-02-01'
+  date_end: ''
+  description: |2-
+      Research, teaching and technology transfer within the VRAI laboratory, on generative and agentic Artificial Intelligence for immersive environments. Supervised by Prof. Emanuele Frontoni.
+
+- title: Adjunct Lecturer
+  company: Università Politecnica delle Marche, Department of Information Engineering
+  company_url: 'https://www.univpm.it/'
+  location: Ancona, Italy
+  date_start: '2025-09-01'
+  date_end: ''
+  description: Advanced programming for video games and virtual reality systems (9 ECTS), B.Sc. in Information Engineering for Video Games and Virtual Reality.
+
+- title: Lecturer, Ph.D. Programme
+  company: University of Milano-Bicocca, Economics, Statistics and Data Science (ECOSTATDATA)
+  company_url: 'https://www.unimib.it/'
+  location: Milan, Italy
+  date_start: '2024-10-01'
+  date_end: ''
+  description: Deep Learning and Computer Vision for Business (2 ECTS), taught annually within the doctoral programme.
+
+- title: Adjunct Lecturer
+  company: University of Macerata
+  company_url: 'https://www.unimc.it/en?set_language=en'
+  location: Macerata, Italy
+  date_start: '2024-06-01'
+  # The CV gives A.Y. 2024/2025 as the last edition; end of that academic year.
+  date_end: '2025-10-31'
+  description: Graphics and Virtual Reality (4 ECTS), within the 60-ECTS teacher qualification pathway.
+
+- title: Visiting Researcher
+  company: Graz University of Technology
+  company_url: 'https://www.tugraz.at/en/home'
+  location: Graz, Austria
+  date_start: '2023-02-01'
+  date_end: '2023-05-31'
+  description: Research on diffusion models for temporally coherent rendering generation, hosted by Prof. Denis Kalkofen.

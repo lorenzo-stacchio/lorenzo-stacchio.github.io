@@ -1,0 +1,58 @@
+# Awards and roles: the block sorts newest first. Rendered by layouts/partials/blocks/accomplishments.html.
+# Source: the CV. See docs/aggiornamento-da-cv.md.
+
+- title: International Program Committee Member and Area Chair, IEEE VR 2027
+  organization: IEEE Conference on Virtual Reality and 3D User Interfaces
+  organization_url: 'https://ieeevr.org/2027/'
+  date_start: '2026-09-01'
+  date_end: ''
+  description: Serving as 1AC/2AC on the International Program Committee, coordinating the peer review of assigned submissions and the involvement of external reviewers in accordance with the conference procedures.
+  url: 'https://ieeevr.org/2027/'
+
+- title: National Scientific Qualification (ASN), Associate Professor
+  organization: Italian Ministry of University and Research
+  organization_url: ''
+  date_start: '2026-07-30'
+  date_end: ''
+  description: Qualification for the role of Associate Professor in Information Processing Systems (IINF-05/A), valid until July 2038.
+  url: ''
+
+- title: Editor of Distinction Award, Author Service
+  organization: Springer Nature
+  organization_url: 'https://www.springernature.com/'
+  date_start: '2026-01-01'
+  date_end: ''
+  description: Awarded to editors in the top 20% for time to first decision.
+  url: ''
+
+- title: Best Paper Award, IEEE VR 2025
+  organization: 32nd IEEE Conference on Virtual Reality and 3D User Interfaces
+  organization_url: ''
+  date_start: '2025-03-01'
+  date_end: ''
+  description: 'For "MineVRA: Exploring the Role of Generative AI-Driven Content Development in XR Environments through a Context-Aware Approach".'
+  url: ''
+
+- title: Associate Editor, The Visual Computer
+  organization: Springer
+  organization_url: 'https://link.springer.com/journal/371/editorial-board'
+  date_start: '2025-02-17'
+  date_end: ''
+  description: "Also Lead Guest Editor of the [Virtual Reality special issue on Agentic AI for Extended Reality](https://link.springer.com/collections/cbiabbbeba)."
+  url: 'https://link.springer.com/journal/371/editorial-board'
+
+- title: Best Project, XR&AI Summer School
+  organization: XR and AI for enhancing cultural and territorial heritage, Matera
+  organization_url: ''
+  date_start: '2022-09-10'
+  date_end: ''
+  description: Winning pitch for a generative AI and augmented reality solution supporting cultural heritage.
+  url: ''
+
+- title: Best Poster, VisMac 2020 Doctoral School
+  organization: VisMac
+  organization_url: ''
+  date_start: '2021-10-06'
+  date_end: ''
+  description: 'For "IMAGO: a family photo album dataset for a socio-historical analysis of the twentieth century".'
+  url: ''

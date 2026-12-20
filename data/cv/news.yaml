@@ -1,0 +1,104 @@
+# News items, any order: the block sorts newest first. Rendered by layouts/partials/blocks/news.html.
+# Source: the CV. See docs/aggiornamento-da-cv.md.
+
+- date: '2026-11-26'
+  tag: Talk
+  title: "Invited talk at XR Italia’s second community and networking day"
+  description: "“Il Progetto Athena”, in the session on the convergence of XR and AI in education and training, Università Cattolica del Sacro Cuore, Milan."
+  url: '/talk/xr-italia-2026/'
+
+- date: '2026-11-17'
+  tag: Publication
+  title: "“Affect-aware human-agent conversations: towards empathic LLM interaction”"
+  description: "[Journal of Ambient Intelligence and Humanized Computing](https://link.springer.com/journal/12652) (Springer), 17(8), 2039–2050."
+  url: '/publication/affect-aware-human-agent-conversations-towards-empathic-llm-interaction/'
+
+- date: '2026-10-05'
+  tag: Workshop
+  title: "Organising XRAG ’26 at IEEE ISMAR 2026"
+  description: The 1st International Workshop on Agentic AI for Extended Reality is co-located with IEEE ISMAR 2026 in Bari, 5–9 October.
+  url: 'https://xrag-workshop.github.io/'
+
+- date: '2026-09-23'
+  tag: Talk
+  title: Public talk at the 5th Macerata Photofestival
+  description: "“Guarda, pensa, genera. Agenti AI tra immagini, mondi e nuovi equilibri di potere”, with Prof. Simona Epasto, on the path from discriminative to generative and agentic AI."
+  url: '/talk/photofestival-macerata-2026/'
+
+- date: '2026-09-01'
+  tag: Service
+  title: Area Chair for IEEE VR 2027
+  description: "International Program Committee member and 1AC/2AC for [IEEE VR 2027](https://ieeevr.org/2027/) (Melbourne, 27 February – 3 March 2027), coordinating the peer review of assigned submissions and the involvement of external reviewers."
+  url: 'https://ieeevr.org/2027/'
+
+- date: '2026-07-30'
+  tag: Qualification
+  title: National Scientific Qualification as Associate Professor
+  description: Italian ASN in Information Processing Systems (IINF-05/A), valid until July 2038.
+  url: '#awards'
+
+- date: '2026-07-27'
+  tag: Publication
+  title: "“Teaching economic and political geography through GeoAI: lessons from the STEM4Humanities project and design-based pedagogies”"
+  description: "[Journal of Geography in Higher Education](https://www.tandfonline.com/journals/cjgh20) (Taylor & Francis), 1–16."
+  url: '/publication/teaching-economic-and-political-geography-through-geoai-lessons-from-the-stem4humanities-project-and-design-based-pedagogies/'
+
+- date: '2026-05-01'
+  tag: Publication
+  title: "“RELD: Regularization by Latent Denoising”"
+  description: "[IEEE Signal Processing Letters](https://signalprocessingsociety.org/publications-resources/ieee-signal-processing-letters), 33, 2305–2309 — a latent-denoising regulariser for inverse problems in image restoration."
+  url: '/publication/reld-regularization-by-latent-denoising/'
+
+- date: '2026-04-01'
+  tag: Publication
+  title: "“Orchestrating Generative AI Paradigms with Human-in-the-Loop for 3D Generation”"
+  description: "[IEEE Transactions on Visualization and Computer Graphics](https://www.computer.org/csdl/journal/tg), in press — combining generative paradigms under human guidance to produce usable 3D content."
+  url: '/publication/orchestrating-generative-ai-paradigms-with-human-in-the-loop-for-3d-generation/'
+
+- date: '2026-03-01'
+  tag: Publication
+  title: "“XaRNold: Assessing the role of virtual humans in immersive fitness environments with aligned flat, multi-view, and 3D parametric visual instruction guidance”"
+  description: "[Virtual Reality](https://link.springer.com/journal/10055) (Springer), 30(4) — co-first-authored study on virtual humans as exercise instructors."
+  url: '/publication/xarnold-assessing-the-role-of-virtual-humans-in-immersive-fitness-environments-with-aligned-flat-multi-view-and-3d-parametric-visual-instruction-guidance/'
+
+- date: '2026-02-01'
+  tag: Publication
+  title: "“Beyond screen time: analyzing the discrepancy between objective and perceived smartphone usage in adolescents”"
+  description: "[Frontiers in Computer Science](https://www.frontiersin.org/journals/computer-science), 8."
+  url: '/publication/beyond-screen-time-analyzing-the-discrepancy-between-objective-and-perceived-smartphone-usage-in-adolescents/'
+
+- date: '2026-01-15'
+  tag: Award
+  title: Editor of Distinction Award from Springer Nature
+  description: Awarded to editors in the top 20% for time to first decision.
+  url: '#awards'
+
+- date: '2026-01-01'
+  tag: Publication
+  title: "“Voice-augmented extended reality digital twin instruction: the case of the Rubik’s Cube”"
+  description: "[Virtual Reality](https://link.springer.com/journal/10055) (Springer), in press — voice as an added channel for digital-twin instruction."
+  url: '/publication/voice-augmented-extended-reality-digital-twin-instruction-the-case-of-the-rubiks-cube/'
+
+- date: '2025-10-01'
+  tag: Publication
+  title: "“RSplitZero: generalized zero-shot learning in remote sensing across attribute splits with single- and multi-modal representations”"
+  description: "[International Journal of Digital Earth](https://www.tandfonline.com/journals/tjde20), 18(2), 2551869."
+  url: '/publication/rsplitzero-generalized-zero-shot-learning-in-remote-sensing-across-attribute-splits-with-single-and-multi-modal-representations/'
+
+- date: '2025-09-15'
+  tag: Workshop
+  title: HUARL, the 1st workshop on Humans in the eXtended AI Loop, held at ICIAP 2025
+  description: Principal organiser of the workshop on human-in-the-loop design and evaluation of immersive AI-driven systems.
+  url: '/conferences/huarl_iciap/'
+
+- date: '2025-03-01'
+  tag: Award
+  title: Best Paper Award at IEEE VR 2025
+  description: "For “MineVRA: Exploring the Role of Generative AI-Driven Content Development in XR Environments through a Context-Aware Approach”, in [IEEE Transactions on Visualization and Computer Graphics](https://www.computer.org/csdl/journal/tg)."
+  url: '/publication/minevra-exploring-the-role-of-generative-ai-driven-content-development-in-xr-environments-through-a-context-aware-approach/'
+
+- date: '2025-02-17'
+  tag: Editorial
+  title: Associate Editor of The Visual Computer
+  description: "Joined the editorial board of [The Visual Computer](https://link.springer.com/journal/371) (Springer), and later Lead Guest Editor of the Virtual Reality special issue on Agentic AI for Extended Reality."
+  url: 'https://link.springer.com/journal/371/editorial-board'

@@ -54,6 +54,11 @@ SHORT_NAMES = [
     ("Neural Computing and Applications", "NCAA"),
     ("Virtual Reality \\& Intelligent Hardware", "VRIH"),
     ("The Visual Computer", "TVC"),
+    ("Ambient Intelligence and Humanized Computing", "JAIHC"),
+    ("Journal of Geography in Higher Education", "JGHE"),
+    ("ECML PKDD", "ECML PKDD Workshops"),
+    ("I-CiTies", "I-CiTies"),
+    ("Radioelektronika", "Radioelektronika"),
     ("CEUR Workshop Proceedings", "CEUR-WS"),
     ("Virtual Reality", "Virtual Reality"),
 ]

@@ -41,6 +41,7 @@ Bachelor Degree | Computer Science | [University of Camerino](https://www.unicam
 
 ## Academic roles
 
+* **International Program Committee member and Area Chair (1AC/2AC)**, [IEEE VR 2027](https://ieeevr.org/2027/)
 * **Associate Editor**, [The Visual Computer](https://link.springer.com/journal/371/editorial-board) (Springer) — since February 2025
 * **Lead Guest Editor**, *Virtual Reality* (Springer) special issue on Agentic AI for Extended Reality
 * **Principal Organizer**, [XRAG '26](https://xrag-workshop.github.io/) — 1st International Workshop on Agentic AI for Extended Reality @ **IEEE ISMAR 2026**
@@ -77,10 +78,10 @@ Bachelor Degree | Computer Science | [University of Camerino](https://www.unicam
 | ------ | ----- | ---------- | ----- |
 | Advanced Programming for Video Games and Virtual Reality Systems (9 ECTS) | B.Sc. | [Politecnica delle Marche](https://www.univpm.it/) | 2025– |
 | Deep Learning and Computer Vision for Business (2 ECTS) | Ph.D. | [Milano-Bicocca](https://www.unimib.it/) | 2023– |
-| Graphics and Virtual Reality (4 ECTS) | Teacher qualification | [Macerata](https://www.unimc.it/en?set_language=en) | 2023– |
+| Graphics and Virtual Reality (4 ECTS) | Teacher qualification | [Macerata](https://www.unimc.it/en?set_language=en) | 2023–2025 |
 | Virtual and Augmented Reality Lab (6 ECTS) | M.Sc. | [Bologna](https://www.unibo.it/it) | 2020–2024 |
 
-Supervisor of 2 B.Sc. theses and co-supervisor of 13 B.Sc./M.Sc. theses across Bologna, Macerata, Politecnica delle Marche and eCampus.
+Supervisor of 8 theses and co-supervisor of 17 B.Sc./M.Sc. theses across Bologna, Macerata, Politecnica delle Marche and eCampus.
 
 ## Funded projects
 

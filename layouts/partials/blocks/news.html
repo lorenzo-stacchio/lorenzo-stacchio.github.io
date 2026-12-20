@@ -1,8 +1,8 @@
 {{/* Wowchemy Blocks: News (site-author block).
 
-     A dated feed of announcements. Items are data, declared in the block's
-     `content.items` in `content/_index.md`, exactly as `experience` and
-     `accomplishments` declare theirs:
+     A dated feed of announcements. Items are data, kept in the file under
+     data/cv/ named by `content.data` (or inline in `content.items`), exactly
+     as `experience` and `accomplishments` declare theirs:
 
        - date: '2026-10-05'      # required, ISO, quoted
          tag: Workshop           # optional short label
@@ -22,6 +22,7 @@
 
 {{/* Newest first, then optionally capped. */}}
 {{ $items := $block.content.items | default slice }}
+{{ with $block.content.data }}{{ $items = index site.Data.cv . }}{{ end }}
 {{ $items = sort $items ".date" "desc" }}
 {{ with $block.content.count }}{{ $items = first . $items }}{{ end }}
 

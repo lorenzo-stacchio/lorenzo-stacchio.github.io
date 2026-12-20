@@ -6,9 +6,9 @@ authors:
 - Lucia Migliorelli
 - Emanuele Frontoni
 - Adriano Mancini
-date: "2026-03-01"
-publishDate: "2026-03-01"
-doi: ""
+date: "2026-06-01"
+publishDate: "2026-06-01"
+doi: "10.1007/s10055-026-01395-2"
 publication_types: ["article-journal"]
 publication: 'Virtual Reality, Springer'
 publication_short: 'Virtual Reality'
@@ -22,4 +22,4 @@ tags:
 featured: false
 ---
 
-Accepted, to be published. Co-first authors: C. Sirocchi and L. Stacchio.
+Co-first authors: C. Sirocchi and L. Stacchio.
