@@ -1,6 +1,12 @@
 # News items, any order: the block sorts newest first. Rendered by layouts/partials/blocks/news.html.
 # Source: the CV. See docs/aggiornamento-da-cv.md.
 
+- date: '2026-12-01'
+  tag: Special Issue
+  title: "Call for papers: Agentic AI for XR, special issue of Virtual Reality (Springer)"
+  description: "Lead Guest Editor of “Human-Centered, Context-Aware, and Spatially Intelligent Immersive Worlds: Agentic AI for XR”. Submissions are open until 15 March 2027."
+  url: 'https://link.springer.com/collections/cbiabbbeba'
+
 - date: '2026-11-26'
   tag: Talk
   title: "Invited talk at XR Italia’s second community and networking day"
